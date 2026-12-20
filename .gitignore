@@ -1,0 +1,14 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Virtual environment for Python projects
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+.py[cod]
+
+#jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
